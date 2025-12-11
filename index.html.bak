@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuliner Khas Kediri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 class="title-animated">🍜 Kuliner Khas Kediri</h1>
+    <p class="subtitle">Mengenal rasa lokal yang unik dan melegenda</p>
+</header>
+
+<nav>
+    <a href="#tahu" class="nav-link">Tahu kuning</a>
+    <a href="#tumpang" class="nav-link">Sambal Tumpang</a>
+    <a href="#gethuk" class="nav-link">Gethuk Pisang</a>
+    <a href="#bekicot" class="nav-link">Sate Bekicot</a>
+</nav>
+
+<section class="container">
+    <h2 class="section-title">Kuliner Ikonik Kediri</h2>
+
+    <div class="cards-grid">
+        <div class="card" id="tahu" data-emoji="🥡">
+            <div class="card-icon">🥡</div>
+            <h3>Tahu kuning</h3>
+            <p>Tahu berwarna kuning khas Kediri yang memiliki tekstur padat, rasa gurih, dan diproduksi secara tradisional oleh masyarakat lokal.</p>
+        </div>
+
+        <div class="card" id="tumpang" data-emoji="🌶️">
+            <div class="card-icon">🌶️</div>
+            <h3>Sambal Tumpang</h3>
+            <p>Sambal khas dari tempe semangit yang difermentasi, menghasilkan rasa unik yang menjadi favorit di banyak warung makan Kediri.</p>
+        </div>
+
+        <div class="card" id="gethuk" data-emoji="🍌">
+            <div class="card-icon">🍌</div>
+            <h3>Gethuk Pisang</h3>
+            <p>Olahan pisang kukus yang dibungkus daun pisang, memiliki rasa manis alami serta aroma khas yang menggugah selera.</p>
+        </div>
+
+        <div class="card" id="bekicot" data-emoji="🐌">
+            <div class="card-icon">🐌</div>
+            <h3>Sate Bekicot</h3>
+            <p>Menu ekstrem namun populer di Kediri, terbuat dari daging bekicot yang diolah hingga empuk dan dibumbui rempah kaya rasa.</p>
+        </div>
+    </div>
+
+    <div class="highlight-section">
+        <h2 class="section-title">Peran AI dalam Pengembangan Kuliner Kediri</h2>
+        <div class="card card-highlight">
+            <p>AI dapat mendukung pelestarian dan promosi kuliner lokal melalui digitalisasi resep, analisis tren kuliner, rekomendasi wisata kuliner, hingga pembuatan konten otomatis untuk promosi UMKM.</p>
+        </div>
+    </div>
+
+    <h2 class="section-title">Fun Fact</h2>
+    <div class="card card-facts">
+        <ul>
+            <li>📍 Tahu Takwa Kediri pertama kali diproduksi oleh pendatang dari Tiongkok pada abad ke-19.</li>
+            <li>🏘️ Kediri disebut "Kota Tahu" karena menjadi pusat produksi tahu terbesar di Jawa Timur.</li>
+            <li>⚡ Sate bekicot awalnya disajikan sebagai makanan stamina.</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Kuliner Kediri — Dibuat dengan Semangat Lokal</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Kuliner Khas Kediri</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Ornamen Batik Background -->
+<div class="batik-ornament top-left"></div>
+<div class="batik-ornament top-right"></div>
+<div class="batik-ornament bottom-left"></div>
+<div class="batik-ornament bottom-right"></div>
+
+<header>
+    <div class="batik-header-top"></div>
+    <div class="header-content">
+        <h1 class="title-animated">🍜 Kuliner Khas Kediri</h1>
+        <p class="subtitle">Mengenal rasa lokal yang unik dan melegenda</p>
+    </div>
+    <div class="batik-header-bottom"></div>
+</header>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-link active">Beranda</a>
+        <a href="#tahu" class="nav-link">Tahu Kuning</a>
+        <a href="#tumpang" class="nav-link">Sambal Tumpang</a>
+        <a href="#gethuk" class="nav-link">Gethuk Pisang</a>
+        <a href="#bekicot" class="nav-link">Sate Bekicot</a>
+        <a href="#galeri" class="nav-link">Galeri</a>
+    </div>
+</nav>
+
+<section class="container">
+    <div class="section-header">
+        <div class="batik-divider left"></div>
+        <h2 class="section-title">Kuliner Ikonik Kediri</h2>
+        <div class="batik-divider right"></div>
+    </div>
+
+    <div class="cards-grid">
+        <div class="card card-tahu" id="tahu">
+            <div class="card-ornament top"></div>
+            <div class="card-icon">🥡</div>
+            <h3>Tahu Kuning</h3>
+            <p>Tahu berwarna kuning khas Kediri yang memiliki tekstur padat, rasa gurih, dan diproduksi secara tradisional oleh masyarakat lokal.</p>
+            <button class="btn-more" onclick="goToDetail('tahu')">Selengkapnya</button>
+            <div class="card-ornament bottom"></div>
+        </div>
+
+        <div class="card card-sambal" id="tumpang">
+            <div class="card-ornament top"></div>
+            <div class="card-icon">🌶️</div>
+            <h3>Sambal Tumpang</h3>
+            <p>Sambal khas dari tempe semangit yang difermentasi, menghasilkan rasa unik yang menjadi favorit di banyak warung makan Kediri.</p>
+            <button class="btn-more" onclick="goToDetail('tumpang')">Selengkapnya</button>
+            <div class="card-ornament bottom"></div>
+        </div>
+
+        <div class="card card-gethuk" id="gethuk">
+            <div class="card-ornament top"></div>
+            <div class="card-icon">🍌</div>
+            <h3>Gethuk Pisang</h3>
+            <p>Olahan pisang kukus yang dibungkus daun pisang, memiliki rasa manis alami serta aroma khas yang menggugah selera.</p>
+            <button class="btn-more" onclick="goToDetail('gethuk')">Selengkapnya</button>
+            <div class="card-ornament bottom"></div>
+        </div>
+
+        <div class="card card-bekicot" id="bekicot">
+            <div class="card-ornament top"></div>
+            <div class="card-icon">🐌</div>
+            <h3>Sate Bekicot</h3>
+            <p>Menu ekstrem namun populer di Kediri, terbuat dari daging bekicot yang diolah hingga empuk dan dibumbui rempah kaya rasa.</p>
+            <button class="btn-more" onclick="goToDetail('bekicot')">Selengkapnya</button>
+            <div class="card-ornament bottom"></div>
+        </div>
+    </div>
+
+    <div class="highlight-section">
+        <div class="section-header">
+            <div class="batik-divider left"></div>
+            <h2 class="section-title">Peran AI dalam Pengembangan Kuliner Kediri</h2>
+            <div class="batik-divider right"></div>
+        </div>
+        <div class="card card-highlight">
+            <div class="highlight-accent left"></div>
+            <p>AI dapat mendukung pelestarian dan promosi kuliner lokal melalui digitalisasi resep, analisis tren kuliner, rekomendasi wisata kuliner, hingga pembuatan konten otomatis untuk promosi UMKM.</p>
+            <div class="highlight-accent right"></div>
+        </div>
+    </div>
+
+    <div class="section-header" style="margin-top:60px;">
+        <div class="batik-divider left"></div>
+        <h2 class="section-title">Fun Fact</h2>
+        <div class="batik-divider right"></div>
+    </div>
+    <div class="card card-facts">
+        <div class="facts-header">Fakta Menarik Tentang Kuliner Kediri</div>
+        <ul>
+            <li>📍 Tahu Kuning Kediri pertama kali diproduksi oleh pendatang dari Tiongkok pada abad ke-19.</li>
+            <li>🏘️ Kediri disebut "Kota Tahu" karena menjadi pusat produksi tahu terbesar di Jawa Timur.</li>
+            <li>⚡ Sate bekicot awalnya disajikan sebagai makanan stamina.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- GALERI / CAROUSEL -->
+<section id="galeri" class="container carousel-section">
+    <div class="section-header">
+        <div class="batik-divider left"></div>
+        <h2 class="section-title">Galeri Kuliner</h2>
+        <div class="batik-divider right"></div>
+    </div>
+
+    <div class="carousel-wrapper">
+        <div class="carousel-thumbs">
+            <img src="tahu kediri.jpeg" alt="Tahu Kuning - Kediri" class="thumb" style="cursor: pointer;">
+            <img src="sambal asli.jpeg" alt="Sambal Tumpang" class="thumb" style="cursor: pointer;">
+            <img src="gethuk asli.jpeg" alt="Gethuk Pisang" class="thumb" style="cursor: pointer;">
+            <img src="sate bekicot.jpeg" alt="Sate Bekicot" class="thumb" style="cursor: pointer;">
+        </div>
+    </div>
+
+    <p class="gallery-hint">Klik gambar untuk memperbesar</p>
+</section>
+
+<!-- MODAL GAMBAR -->
+<div id="imageModal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true">
+        <button class="modal-close" aria-label="Close">&times;</button>
+        <img src="" alt="Preview" id="modalImage">
+        <p id="modalCaption"></p>
+    </div>
+</div>
+
+<!-- MODAL DETAIL PRODUK (Selengkapnya) -->
+<div id="detailModal" class="detail-modal" style="display:none;">
+    <div class="detail-modal-content">
+        <button class="detail-modal-close" onclick="closeDetailModal()">✕</button>
+        <div id="detailContent"></div>
+    </div>
+</div>
+
+<footer>
+    <div class="batik-footer-top"></div>
+    <p>&copy; 2025 Kuliner Kediri — Dibuat dengan Semangat Lokal</p>
+    <div class="batik-footer-bottom"></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

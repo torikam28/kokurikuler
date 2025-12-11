@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Kuliner - Kediri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Ornamen Batik Background -->
+<div class="batik-ornament top-left"></div>
+<div class="batik-ornament top-right"></div>
+<div class="batik-ornament bottom-left"></div>
+<div class="batik-ornament bottom-right"></div>
+
+<header>
+    <div class="batik-header-top"></div>
+    <div class="header-content">
+        <h1 class="title-animated">🍜 Kuliner Khas Kediri</h1>
+        <p class="subtitle">Mengenal rasa lokal yang unik dan melegenda</p>
+    </div>
+    <div class="batik-header-bottom"></div>
+</header>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-link">← Kembali ke Beranda</a>
+    </div>
+</nav>
+
+<section class="container detail-page">
+    <button class="btn-back" onclick="window.history.back()">← Kembali</button>
+
+    <div id="detail-content" class="detail-content">
+        <!-- Konten dinamis akan dimuat dari script.js -->
+    </div>
+
+    <hr style="border: none; height: 3px; background: linear-gradient(90deg, transparent, #a78bfa, transparent); margin: 50px 0;">
+
+    <div class="related-products">
+        <h3 style="color: #6d28d9; text-align: center; margin-bottom: 30px; font-size: 1.5rem;">Kuliner Lainnya</h3>
+        <div class="related-grid" id="related-grid">
+            <!-- Akan dimuat dinamis dari script.js -->
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="batik-footer-top"></div>
+    <p>&copy; 2025 Kuliner Kediri — Dibuat dengan Semangat Lokal</p>
+    <div class="batik-footer-bottom"></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
